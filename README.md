@@ -60,7 +60,8 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manvimanvi22&bg_color=0D0D0D&color=A89BC2&line=7C6FA0&point=D0C5E8&area=true&area_color=1A1A2E&hide_border=true" width="95%" />
+<img src="https://github-readme-stats.vercel.app/api?username=manvimanvi22&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=A89BC2&text_color=D0C5E8&icon_color=7C6FA0&border_radius=8" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvimanvi22&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=A89BC2&text_color=D0C5E8&border_radius=8" width="48%" />
 
 </div>
 
